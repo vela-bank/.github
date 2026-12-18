@@ -293,7 +293,8 @@ Un cambio está terminado cuando:
 - [`docs/architecture/`](https://github.com/vela-bank/docs/tree/main/docs/architecture):
   arquitectura, repositorios, límites y flujos.
 - [`docs/adr/`](https://github.com/vela-bank/docs/tree/main/docs/adr): decisiones de arquitectura.
-- [`docs/contracts/`](https://github.com/vela-bank/docs/tree/main/docs/contracts): OpenAPI y eventos.
+- [`docs/contracts/`](https://github.com/vela-bank/docs/tree/main/docs/contracts): documentación de eventos v0 mientras se migran.
+- [`contracts`](https://github.com/vela-bank/contracts): especificaciones OpenAPI y eventos.
 - [`docs/operations/`](https://github.com/vela-bank/docs/tree/main/docs/operations): desarrollo
   local, CI/CD, seguridad, observabilidad y testing.
 - [`docs/governance/`](https://github.com/vela-bank/docs/tree/main/docs/governance): organización,
